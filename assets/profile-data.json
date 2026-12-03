@@ -2,12 +2,21 @@
   "user": {
     "login": "RahulSinghParmar",
     "name": "Rahul Parmar",
-    "public_repos": 51,
+    "public_repos": 52,
     "followers": 11,
     "following": 39,
     "html_url": "https://github.com/RahulSinghParmar"
   },
   "repos": [
+    {
+      "name": "For-You-Always",
+      "html_url": "https://github.com/RahulSinghParmar/For-You-Always",
+      "description": "A living ASCII portrait and personal dedication by Rahul Singh Parmar.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-02T11:05:21Z"
+    },
     {
       "name": "RahulSinghParmar",
       "html_url": "https://github.com/RahulSinghParmar/RahulSinghParmar",
@@ -235,15 +244,15 @@
     }
   ],
   "languages": {
-    "Python": 2203915,
-    "JavaScript": 279655,
+    "JavaScript": 326437,
+    "CSS": 408622,
+    "Python": 2250789,
+    "HTML": 253866,
     "PowerShell": 19151,
     "Dockerfile": 6781,
     "Shell": 196942,
     "TypeScript": 884273,
-    "CSS": 401550,
     "Ruby": 555,
-    "HTML": 251327,
     "Java": 99839,
     "TeX": 97020
   },
@@ -2085,8 +2094,13 @@
     },
     {
       "date": "2026-12-02",
-      "count": 2,
-      "level": 2
+      "count": 4,
+      "level": 3
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0,
+      "level": 0
     }
   ]
 }
