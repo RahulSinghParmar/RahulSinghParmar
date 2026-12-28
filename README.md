@@ -39,7 +39,7 @@ $ cat about.txt
 
 Hi, I’m **Rahul Singh Parmar**—a **Team Lead Network Engineer** in Mumbai who builds, secures, and operates the systems behind reliable services. During the week I work across networks, infrastructure, security, Windows/Linux administration, monitoring, and data center operations. On weekends I turn operational problems into small developer tools.
 
-- Building **[Home Server Heartbeat](https://github.com/RahulSinghParmar/home-server-heartbeat)** and **[Infrastructure Maintenance Page](https://github.com/RahulSinghParmar/maintenance-page)**
+- Building **[HomeLab-SelfHosting](https://github.com/RahulSinghParmar/HomeLab-SelfHosting)**, **[Home Server Heartbeat](https://github.com/RahulSinghParmar/home-server-heartbeat)** and **[Infrastructure Maintenance Page](https://github.com/RahulSinghParmar/maintenance-page)**
 - Daily work: **Cisco · Brocade · Sophos · Windows Server · Linux · PRTG · Domotz**
 - Current path: **AWS networking · PowerShell/Python automation · security engineering**
 - Homelab: **Docker · Nextcloud · Jellyfin · Mattermost · self-hosting**
@@ -111,6 +111,25 @@ Hi, I’m **Rahul Singh Parmar**—a **Team Lead Network Engineer** in Mumbai wh
 
 ## `~/` homelab
 
+### [HomeLab-SelfHosting](https://github.com/RahulSinghParmar/HomeLab-SelfHosting) · Atlas v4
+
+**If I shut down my app server for maintenance, can I still turn on the lights?**
+
+That question shaped my Atlas v4 reference architecture. **Atlas** runs the applications. **Pulse** keeps home automation, DNS and monitoring on a separate mini PC. **Vault** stores files and sends encrypted backups off site.
+
+<a href="https://github.com/RahulSinghParmar/HomeLab-SelfHosting/blob/main/docs/atlas-v4/topology.svg">
+  <img src="https://raw.githubusercontent.com/RahulSinghParmar/HomeLab-SelfHosting/836d5127107afec4a27bb3404701a6c5aba78c88/docs/atlas-v4/overview.svg" width="100%" alt="Atlas v4 reference architecture. Fibre and 5G feed a pfSense firewall. Two switches provide preferred and alternate paths to Atlas for compute, Pulse for home automation and Vault for storage.">
+</a>
+
+**[Full network map](https://github.com/RahulSinghParmar/HomeLab-SelfHosting/blob/main/docs/atlas-v4/topology.svg)** · [Design and recovery guide](https://github.com/RahulSinghParmar/HomeLab-SelfHosting/tree/main/docs/atlas-v4) · [Read my LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7543111121210245120/)
+
+You can start on one computer. My [guided installer](https://github.com/RahulSinghParmar/HomeLab-SelfHosting/blob/main/docs/local-install.md) lets you try one of 11 experimental Docker Compose profiles with sample data.
+
+<details>
+<summary><strong>Inside my running homelab</strong> · Glance and service monitoring</summary>
+
+<br>
+
 <div align="center">
 <a href="https://dash.parmar.homes">
 <picture>
@@ -124,6 +143,8 @@ Hi, I’m **Rahul Singh Parmar**—a **Team Lead Network Engineer** in Mumbai wh
 The lab is where I practice infrastructure ownership end to end: networking, access control, storage, observability, patching, backups, failure handling, and documentation someone else can follow. The public surface runs on **Glance** and presents selected operational context; addresses, credentials, and control actions are deliberately kept out of this README.
 
 **[Open the public homelab dashboard →](https://dash.parmar.homes)**
+
+</details>
 
 ---
 
